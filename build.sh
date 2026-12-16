@@ -51,7 +51,7 @@ if [ ! -e website-docs/.git ]; then
   if [ -d "website-docs" ]; then
     rm -rf website-docs
   fi
-  # Clone the pingcap/website-docs repository.
+  # Clone the pingcap/website-docs repository. 
   git clone --single-branch --branch byoc-ga-banner https://github.com/pingcap/website-docs
 fi
 
